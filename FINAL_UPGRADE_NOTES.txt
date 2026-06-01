@@ -1,0 +1,9 @@
+Full upgrade applied:
+- Rebuilt hero into cleaner visual layout.
+- Fixed dark section image sizing and spacing.
+- Removed fake testimonials and replaced with trust cards.
+- Hid any floating CTA bubble.
+- Fixed CTA button shape.
+- Added author positioning/case-study style section.
+- Improved responsive behavior.
+- Kept Vercel backend and /api/lead route intact.

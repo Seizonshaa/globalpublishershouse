@@ -1,0 +1,14 @@
+Final production upgrade completed.
+
+Changes:
+- Replaced weak circular navbar logo with a clean inline book-icon brand mark.
+- Added your 4 new uploaded images as book concept visuals.
+- Reworked homepage to be more visual, emotional, and publishing-specific.
+- Added book titles:
+  1. The Distance Between Generations — Lessons We Carry Forward
+  2. In Motion — The Discipline of Becoming
+  3. Solitude & Creation — Where Great Ideas Begin
+  4. The Shadow Self — Confronting Who We Avoid Becoming
+- Kept Vercel backend at /api/lead.
+- Kept forms connected to the Vercel serverless backend.
+- Sample testimonials are placeholders. Replace with real testimonials when available.
